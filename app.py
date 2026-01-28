@@ -18,9 +18,9 @@ if st.button("Submit", key="btn1"):
 # # Section 2: Static Table
 st.subheader("Section 2: Static Student Table")
 students = [
-    {"name": "Jebinjackson", "age": 18},
-    {"name": "Kishore K", "age": 21},
-    {"name": "Kishore B", "age": 19},
+    {"name": "Jebin", "age": 18},
+    {"name": "Kishore", "age": 21},
+    {"name": "kishore B", "age": 19},
     {"name": "Dharaneesh", "age": 20}
  ]
 st.table(students)
@@ -46,7 +46,9 @@ st.divider()
 # Section 4: Bar Chart
 st.subheader("Section 4: Subject Marks")
 data = {
-    "Subject": ["Maths", "Physics", "Chemistry" "Biology" "Tamil"],
-    "Marks": [85, 90, 95, 98, 99]}
+    "Subject": ["Maths", "Physics", "Chemistry", "Biology"],
+    "Marks": [85, 90, 95]
+}
 df = pd.DataFrame(data)
 st.bar_chart(df.set_index("Subject"))
+
